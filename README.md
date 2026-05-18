@@ -56,3 +56,61 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+
+# Mini Project Bank Sampah Laravel
+
+Aplikasi mini CRUD Bank Sampah menggunakan:
+
+- Laravel
+- Tailwind CSS
+- MySQL (XAMPP)
+- Query Builder Laravel
+
+## Fitur
+- Create Data Sampah
+- Read Data Sampah
+- Update Data Sampah
+- Delete Data Sampah
+
+## Cara Menjalankan
+
+1. Clone repository
+
+```bash
+git clone LINK_GITHUB
+```
+
+2. Install dependency
+
+```bash
+composer install
+npm install
+```
+
+3. Copy env
+
+```bash
+cp .env.example .env
+```
+
+4. Generate key
+
+```bash
+php artisan key:generate
+```
+
+5. Setup database di XAMPP
+
+6. Jalankan migration
+
+```bash
+php artisan migrate --seed
+```
+
+7. Jalankan project
+
+```bash
+php artisan serve
+```
